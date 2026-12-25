@@ -39,3 +39,10 @@ Content-Type: application/json
 
 ### 7. ลบเมนูกาแฟ (204 No Content)
 DELETE {{baseUrl}}/coffees/2
+### 8. (Lab 05) ปิดสถานะการขายอย่างเดียว (200 OK, available = false) -> แคปภาพหน้าจอนี้เป็น screenshots/lab05-patch.png
+PATCH {{baseUrl}}/coffees/3
+Content-Type: application/json
+
+{
+  "available": false
+}
